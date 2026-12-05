@@ -51,3 +51,7 @@ The [Apple Ads Campaign Management API to Platform API Migration Kit](https://pa
 Text matching: URLs or field names built at runtime can be missed. Independent project, not affiliated with Apple.
 
 MIT licensed.
+
+## Other dated API shutdowns
+
+The [API Sunset Tracker](https://prajwalsaggurthi.github.io/api-sunset-tracker/) lists every dated shutdown we track (OpenAI, Google, Shopify, Apple, Microsoft), each with its vendor source and a free scanner.
